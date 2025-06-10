@@ -1,21 +1,20 @@
 # Robson Ferreira
 
-### **Desenvolvedor de Software** 
+### **Engenheiro de Software** 
 
 ## **Sobre Mim**
 
 
-Sou um Desenvolvedor de Sistemas apaixonado por tecnologia desde criança, estou sempre buscando as melhores soluções, me preocupando com padrões de arquitetura e desempenho do sistema para a melhor organização do código e escalabilidade, utilizando código limpo e componentes reutilizáveis, além de sempre fazer testes unitários garantindo o correto funcionamento do sistema. 
+Sou Engenheiro de Software com paixão por tecnologia desde a infância, focado em desenvolver soluções escaláveis, performáticas e bem estruturadas. Tenho experiência sólida em Back-End com Python (Django Rest Framework) e Node.js (NestJS), além de atuar no Front-End com Next.js. Priorizo código limpo, reutilizável, testes automatizados e boas práticas de arquitetura de software.
 
-Atualmente, estou atuando como desenvolvedor Full Stack com Python utilizando Django Rest Framework no Back End e no Front End com NextJS, além do desenvolvimento de microsserviços no back-end com NestJS.
+Iniciei minha carreira com Java, desenvolvendo aplicações com Swing e posteriormente com Spring Boot, onde aprofundei conhecimentos em testes unitários, documentação com Swagger, autenticação, e bancos de dados relacionais e NoSQL.
 
-A minha trajetória profissional começou atuando como desenvolvedor Java usando frameworks como o Swing onde desenvolvi os meus primeiros projetos e tive posteriormente a oportunidade de atuar em pequenos projetos com Spring Boot, foi onde amadureci aprendendo a realizar testes unitários, documentação de API com Swagger, banco de dados relacionais e não relacionais e fluxos de autenticação no Back-End.
+Com o tempo, ampliei minha atuação para o Front-End, utilizando JavaScript e TypeScript, desenvolvendo SPAs com React e Angular, além de sites estáticos e interfaces responsivas.
 
-Posteriormente comecei a aprender o desenvolvimento no front-end, comecei a estudar JavaScript e TypeScript, onde tive a oportunidade de atuar no desenvolvimento de interfaces web, desenvolvendo projetos de sites estáticos e amadurecendo no front-end, utilizando SPA com React e Angular em alguns projetos freelancers.
+Entre 2023 e 2024, atuei em projetos de RPA usando Python e Node.js, automatizando processos e integrando sistemas.
 
-Entre 2023 e 2024 atuei em alguns projetos desenvolvendo RPA em Python e Node.
+Sou comprometido com o aprendizado contínuo e com a entrega de valor nos projetos em que atuo. Gosto de compartilhar conhecimento com a equipe, contribuir com ideias e encarar novos desafios.
 
-Sou dedicado e sempre buscando o aprimoramento contínuo das minhas habilidades e procuro contribuir significativamente para os projetos em que me envolvo e compartilho meus conhecimentos, assim como procuro aprender com a minha equipe. Estou aberto para novos desafios, estou sempre buscando conhecimento e amadurecimento nas minhas competências e procurando sempre renovar o meu conhecimento.
 ## **Tecnologias**
 
 Minhas habilidades técnicas incluem:
