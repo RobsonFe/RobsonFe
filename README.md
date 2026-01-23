@@ -5,15 +5,7 @@
 ## **Sobre Mim**
 
 
-Sou Engenheiro de Software com paixão por tecnologia desde a infância, focado em desenvolver soluções escaláveis, performáticas e bem estruturadas. Tenho experiência sólida em Back-End com Python (Django Rest Framework) e Node.js (NestJS), além de atuar no Front-End com Next.js. Priorizo código limpo, reutilizável, testes automatizados e boas práticas de arquitetura de software.
-
-Iniciei minha carreira com Java, desenvolvendo aplicações com Swing e posteriormente com Spring Boot, onde aprofundei conhecimentos em testes unitários, documentação com Swagger, autenticação, e bancos de dados relacionais e NoSQL.
-
-Com o tempo, ampliei minha atuação para o Front-End, utilizando JavaScript e TypeScript, desenvolvendo SPAs com React e Angular, além de sites estáticos e interfaces responsivas.
-
-Entre 2023 e 2024, atuei em projetos de RPA usando Python e Node.js, automatizando processos e integrando sistemas.
-
-Sou comprometido com o aprendizado contínuo e com a entrega de valor nos projetos em que atuo. Gosto de compartilhar conhecimento com a equipe, contribuir com ideias e encarar novos desafios.
+Sou Engenheiro de Software com paixão por tecnologia desde a infância, focado em desenvolver soluções escaláveis, performáticas e bem estruturadas. Tenho experiência sólida em Back-End com Python, Node e Java, além de já ter atuado no front-end com React e Angular. Priorizo boas práticas de desenvolvimento de software. Sou comprometido com o aprendizado contínuo e com a entrega de valor nos projetos em que atuo. Gosto de compartilhar conhecimento, contribuir com ideias, aprender com a equipe e encarar novos desafios.
 
 ## **Tecnologias**
 
@@ -88,7 +80,7 @@ Minhas habilidades técnicas incluem:
     
 <hr>
 
-## **Conecte-se Comigo**
+## **Contato**
 
 Você pode me encontrar nas redes sociais e no LinkedIn:
 
@@ -98,6 +90,6 @@ Você pode me encontrar nas redes sociais e no LinkedIn:
 
 ## **Entre em Contato**
 
-📧 Email: robsonfe.dev@gmail.com
+📧 Email: robsonfe.dev@gmail.com | robson.ferreira@ativos.com
 
-Fique à vontade para me contatar e conhecer mais sobre meu trabalho e paixão pela tecnologia!
+Fique à vontade para me contatar e conhecer mais sobre meu trabalho!
