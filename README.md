@@ -5,7 +5,11 @@
 ## **Sobre Mim**
 
 
-Sou Engenheiro de Software com paixão por tecnologia desde a infância, focado em desenvolver soluções escaláveis, performáticas e bem estruturadas. Tenho experiência sólida em Back-End com Python, Node e Java, além de já ter atuado no front-end com React e Angular. Priorizo boas práticas de desenvolvimento de software. Sou comprometido com o aprendizado contínuo e com a entrega de valor nos projetos em que atuo. Gosto de compartilhar conhecimento, contribuir com ideias, aprender com a equipe e encarar novos desafios.
+Atualmente, sou Engenheiro de Software na Ativos Precatórios, onde foco no desenvolvimento da plataforma Celer. Meu trabalho diário envolve resolver desafios complexos de LegalTech, como gestão de ativos judiciais e automação de propostas em tempo real. É um ambiente que exige alto desempenho e precisão, onde foco em construir soluções escaláveis e bem estruturadas utilizando principalmente Python (Django) e NestJS no back-end, além de React e Next.js para interfaces dinâmicas.
+
+Construí minha base técnica em ecossistemas de tipagem forte, como o Java (Spring Boot), o que me deu o rigor necessário para priorizar padrões de projeto, SOLID, DRY e Clean Code em qualquer tecnologia que eu utilize. Acredito que a engenharia de software vai muito além de linguagens de programação; trata-se de entender profundamente a regra de negócio para entregar soluções resilientes, permitindo que o sistema continue evoluindo de forma sustentável para outros desenvolvedores.
+
+Gosto de compartilhar conhecimento, contribuir com ideias, aprender com a equipe e encarar novos desafios.
 
 ## **Tecnologias**
 
